@@ -46,7 +46,7 @@ requestAnimationFrame(draw);
 if (!calm) { setInterval(firework, 2200); setInterval(fallingStar, 3100); }
 
 // The Python-inspired wish, typed one character at a time
-const WISH = 'year = 2027\n\nwhile year == 2027:\n    learn()\n    grow()\n    achieve()\n    stay_positive()\n    succeed()\nprint(Career Growth📈)';
+const WISH = 'year = 2027\n\nwhile year == 2027:\n    learn()\n    grow()\n    achieve()\n    stay_positive()\n    succeed()\nprint("Career Growth📈")';
 let typing;
 function typeWish() {
 clearInterval(typing);
